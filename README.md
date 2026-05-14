@@ -1,2 +1,0 @@
-# support
-Discord support link
